@@ -1,0 +1,5 @@
+GAN
+scalling std
+ML 
+keras tuner
+overfitting fixing
