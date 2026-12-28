@@ -1,0 +1,32 @@
+              precision    recall  f1-score   support
+
+       Alive     0.9194    0.9243    0.9218       185
+        Dead     0.5172    0.5000    0.5085        30
+
+    accuracy                         0.8651       215
+   macro avg     0.7183    0.7122    0.7152       215
+weighted avg     0.8632    0.8651    0.8642       215
+
+Rows actual, columns predicted [Alive, Dead]
+[[171  14]
+ [ 15  15]]
+ROC AUC 0.8005
+Average precision 0.5895
+Balanced accuracy 0.7122
+Always Alive accuracy 0.8605
+Development 858, test 215
+{
+  "weight": 5.0,
+  "lr": 0.01,
+  "layers": [
+    16,
+    8
+  ],
+  "batch": 512,
+  "alpha": 0.1,
+  "activation": "relu",
+  "epochs": 20,
+  "threshold": 0.58,
+  "cv_macro_f1": 0.6833108412055781,
+  "cv_ap": 0.3851013700038187
+}
